@@ -1,6 +1,6 @@
 # Why do two three-colour Ramsey graphs first differ at the sixth moment?
 
-**汪成浩 (Wang Chenghao)** · [中文](README.md) · [Proof in English](proof.en.md) · [Data](experiment/results/direct)
+**汪成浩 (Wang Chenghao)** · [中文](README.md) · [Direct proof](lean/parity/README.en.md) · [Diagram proof](proof.en.md) · [Data](experiment/results/direct)
 
 Start from either of two fixed triangle-free three-colourings of the complete graph on 16 vertices. Add one vertex and colour the 16 new edges independently using a common probability vector $(r,g,b)$. Let $N$ count the new monochromatic triangles.
 
@@ -31,6 +31,8 @@ The original experiment was performed in Open-Science. The later local replicati
 
 ## Proof status and attribution
 
-The [full Lean project](lean/full) uses Lean 4.26.0 and a native counting certificate. Run `lake build Ramsey` inside that directory. The separate [analytic project](lean/analytic) covers selected steps of the paper argument. An end-to-end enumeration-free formalization remains open.
+The [full Lean project](lean/full) uses Lean 4.26.0 and a native counting certificate. Run `lake build Ramsey` inside that directory. The separate [analytic project](lean/analytic) covers selected steps of the paper argument. The original diagram route is still partially formalized.
+
+Version 1.1 adds an [end-to-end finite-difference proof](lean/parity/README.en.md) of the same raw-moment statement. It uses the same graph and moment definitions without the native certificate. Group translations turn the difference of expectations into a sixth finite difference. Run `python lean/parity/check.py` with Lean 4.26.0 to rebuild the [theorems](lean/parity/PureMoment.lean) in a clean directory and check seven [axiom reports](lean/parity/check.log).
 
 The base graphs are classical. See [related work](literature.md) and the references in the [Chinese proof](proof.md). This is an AI-assisted research manuscript, without external peer review or a claim of priority. Code is licensed under MIT. Original writing, figures and data are under CC BY 4.0. See [license scope](LICENSE.md).

@@ -1,5 +1,7 @@
 # 为什么恰好是三个二次因子？
 
+另见[已由 Lean 4 完整验证的有限差分证明](lean/parity/README.md)。本篇保留四点消去和傅里叶路线。
+
 ## 两类三色 Ramsey 染色的六阶矩差 · 不依赖枚举的证明
 
 **汪成浩** · [English proof](proof.en.md) · [先行工作](literature.md) · [复核记录](validation.md)

@@ -1,0 +1,28 @@
+Lean (version 4.26.0, x86_64-w64-windows-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+Checking Model.lean
+Checking Bridge.lean
+'Ramsey17.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Differences.lean
+'Ramsey17.Parity.diff_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ramsey17.Parity.diff_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Boxes.lean
+Checking Scores.lean
+Checking ScoreBridge.lean
+'Ramsey17.Parity.score_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Twists.lean
+'Ramsey17.Parity.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LocalTriple.lean
+'Ramsey17.Parity.localThird' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Network.lean
+'Ramsey17.Parity.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CloseForm.lean
+'Ramsey17.Parity.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PureMoment.lean
+'Ramsey17.Parity.rational_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ramsey17.Parity.scaled_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ramsey17.Parity.scaled_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ramsey17.Parity.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ramsey17.Parity.sixth_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ramsey17.Parity.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ramsey17.Parity.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Clean build passed. All seven target reports contain only allowed axioms.

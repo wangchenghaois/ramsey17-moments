@@ -1,5 +1,7 @@
 # Why three quadratic factors?
 
+See also the [fully formalized direct proof](lean/parity/README.en.md). The argument below uses the separate diagram approach.
+
 **汪成浩 (Wang Chenghao)** · [中文证明](proof.md) · [Prior work and scope](literature.md)
 
 Let $A,B$ be the two explicitly labelled three-colourings of $K_{16}$ below. Add one vertex. Colour its incident edges independently with the same law $p=(r,g,b)$, where $r+g+b=1$. Let $N$ count the new monochromatic triangles and write $\Delta_k=E_B N^k-E_A N^k$. A four-set is special if every vertex sees all three colours inside it. Write $h=H_A-H_B$ for the difference in counts of special sets.

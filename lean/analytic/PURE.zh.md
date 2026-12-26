@@ -1,5 +1,7 @@
 # 纯推导补充验证
 
+本目录为原稿路线。另见 [v1.1 有限差分路线](../parity/README.md)，已独立连通至原始加权矩定义。
+
 Lean 4.26.0，使用 Std。解压后在独立目录中运行 check-pure.ps1，要求 lean 已在 PATH。Weighted 的多项式归一化较慢。Analytic.out 是本次顶层核验记录。
 
 * Blocks 的 iid_partition 对任意槽位列表，在给定按顶点独立分解的矩条件下，用递归选取首块证明同点分划展开。每次处理首个剩余槽位，避免将分划块排序而多计。Analytic 的 third 证明单标签三阶累积量等于归一化中心三次积。
