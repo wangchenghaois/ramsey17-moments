@@ -1,0 +1,9 @@
+name = "ramsey17"
+version = "1.0.0"
+defaultTargets = ["Ramsey"]
+[[lean_lib]]
+name = "Model"
+precompileModules = true
+[[lean_lib]]
+name = "Ramsey"
+roots = ["Ramsey", "Formula", "Bridge", "Algebra", "Certificate", "LocalCounts"]

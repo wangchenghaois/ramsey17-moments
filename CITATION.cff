@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use its code, data or proof."
+title: "两种三色 Ramsey 底图，为什么到第六阶矩才分开？"
+type: software
+authors:
+  - family-names: "汪"
+    given-names: "成浩"
+repository-code: "https://github.com/wangchenghaois/ramsey17-moments"
+version: "1.0.0"
+license:
+  - MIT
+  - CC-BY-4.0

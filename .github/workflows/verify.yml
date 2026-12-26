@@ -1,0 +1,24 @@
+name: Verify Ramsey moments
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check saved distributions
+        run: python3 verify.py
+      - name: Replay faults and verify the K4 polynomial
+        run: python3 audit.py
+      - name: Recompute all assignments on manual runs
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 crosscheck.py scratch-full

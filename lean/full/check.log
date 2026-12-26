@@ -1,0 +1,22 @@
+Lean (version 4.26.0, x86_64-w64-windows-gnu, commit d8204c9fd894f91bbb2cdfec5912ec8196fd8562, Release)
+ℹ [2/11] Replayed Algebra
+info: Algebra.lean:83:0: 'Ramsey17.Pure.uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/11] Replayed LocalCounts
+info: LocalCounts.lean:32:0: 'Ramsey17.special_counts' depends on axioms: [propext]
+info: LocalCounts.lean:33:0: 'Ramsey17.pair_parameters' depends on axioms: [propext]
+ℹ [7/11] Replayed Bridge
+info: Bridge.lean:193:0: 'Ramsey17.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/11] Replayed Certificate
+info: Certificate.lean:30:0: 'Ramsey17.count_certificate' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+ℹ [9/11] Replayed Formula
+info: Formula.lean:38:0: 'Ramsey17.eval_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [10/11] Replayed Ramsey
+info: Ramsey.lean:46:0: 'Ramsey17.lower' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Ramsey.lean:47:0: 'Ramsey17.sixth_formula' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Ramsey.lean:48:0: 'Ramsey17.boundary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Ramsey.lean:49:0: 'Ramsey17.separated' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+Build completed successfully (11 jobs).

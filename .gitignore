@@ -1,0 +1,12 @@
+.lake/
+*.olean
+*.ilean
+*.olean.*
+__pycache__/
+*.py[cod]
+.env*
+*.science
+*.zip
+Thumbs.db
+.DS_Store
+scratch-*/
